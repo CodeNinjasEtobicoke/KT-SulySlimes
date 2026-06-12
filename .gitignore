@@ -3,13 +3,13 @@
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
 .utmp/
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
+/KT-SulySlime/[Ll]ibrary/
+/KT-SulySlime/[Tt]emp/
+/KT-SulySlime/[Oo]bj/
+/KT-SulySlime/[Bb]uild/
+/KT-SulySlime/[Bb]uilds/
+/KT-SulySlime/[Ll]ogs/
+/KT-SulySlime/[Uu]ser[Ss]ettings/
 *.log
 
 # MemoryCaptures can get excessive in size.
